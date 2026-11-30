@@ -1,0 +1,11 @@
+record_id,arrival_date,origin_country,destination_country,visa_category,arrival_count
+I001,2026-01-05,Country_A,Country_X,Work,120
+I002,2026-01-12,Country_B,Country_X,Study,85
+I003,2026-01-19,Country_C,Country_Y,Visit,210
+I004,2026-02-03,Country_A,Country_X,Study,64
+I005,2026-02-11,Country_B,Country_Y,Work,95
+I006,2026-02-20,Country_D,Country_X,Visit,150
+I007,2026-03-02,Country_C,Country_Y,Work,72
+I008,2026-03-15,Country_A,Country_X,Visit,180
+I009,2026-03-22,Country_D,Country_Y,Study,48
+I010,2026-03-28,Country_B,Country_X,Work,110
